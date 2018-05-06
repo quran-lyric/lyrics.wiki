@@ -1,0 +1,1 @@
+* [Tutorial cara bikin file LRC](https://github.com/quran-lyric/lyrics/wiki/Tutorial-cara-bikin-file-LRC)
